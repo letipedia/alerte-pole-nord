@@ -1,6 +1,6 @@
 // Récupérer la date actuelle
-//const aujourdHui = new Date();
-const aujourdHui = new Date(2026, 11, 9);
+const aujourdHui = new Date();
+//const aujourdHui = new Date(2026, 11, 9);
 
 // Récupérer le jour et le mois
 const jour = aujourdHui.getDate();
