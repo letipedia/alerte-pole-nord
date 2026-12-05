@@ -271,7 +271,7 @@ const jours = {
       }
     ],
 
-    cadeau: 9
+    cadeau: 2
   },
 
 14: {
@@ -508,7 +508,7 @@ const jours = {
 
     ],
 
-    cadeau: 2
+    cadeau: 9
   }
 
 };
